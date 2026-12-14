@@ -11,7 +11,7 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fbf6ee,#16120f);--ink:light-dark(#141210,#f5efe6);--soft:light-dark(#615a51,#b9aea0);--rule:light-dark(#e4dacb,#3a332c);--card:light-dark(#ffffff,#221d18);--chip:light-dark(#f3ece1,#2c2620);
---on:#141210;--mari:#ffb627;--rose:#f7a1bd;--sage:#b4c9a8;--sky:#bfe2f3;--coral:#ff8a5b;--lime:#e2f26f;--red:#ff3b30;--night:#2a1620}
+--on:#141210;--mari:#ffb627;--rose:#f7a1bd;--sage:#b4c9a8;--sky:#bfe2f3;--coral:#ff8a5b;--lime:#e2f26f;--night:#2a1620}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -35,7 +35,6 @@ button{font:inherit;color:inherit}
 .btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--on)}
 .btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--on)}
 .btn.alt{background:#fff;color:var(--on)}
-.btn .dot{width:10px;height:10px;border-radius:50%;background:var(--red)}
 
 /* ribbon + nav */
 .rib{background:var(--on);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
@@ -43,8 +42,6 @@ button{font:inherit;color:inherit}
 .nav{position:sticky;top:10px;z-index:30;padding-inline:max(4vw,16px);margin-top:10px}
 .nav>div{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:8px 24px;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border:2px solid var(--ink);border-radius:999px;padding:6px 6px 6px 20px}
 .logo{font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px;white-space:nowrap}
-.logo i{width:12px;height:12px;border-radius:50%;background:var(--red);animation:blink 1.4s ease-in-out infinite}
-@keyframes blink{50%{opacity:.25}}
 .nav a.l{text-decoration:none;font-size:15px;font-weight:500}
 .nav a.l:hover{text-decoration:underline}
 .nav .btn{min-height:44px;padding:0 18px;font-size:15px;box-shadow:none;border-color:var(--ink);background:var(--ink);color:var(--bg)}
@@ -74,7 +71,7 @@ button{font:inherit;color:inherit}
 .tick{background:var(--rose);color:var(--on);border-block:2px solid var(--on);overflow:hidden;white-space:nowrap;padding:14px 0}
 .tick div{display:inline-flex;gap:40px;animation:tick 38s linear infinite;padding-left:40px}
 .tick span{font-size:clamp(20px,2.2vw,28px);font-weight:600;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:40px}
-.tick span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--red)}
+.tick span::after{content:"";width:10px;height:10px;background:var(--on);transform:rotate(45deg)}
 @keyframes tick{to{transform:translateX(-50%)}}
 
 /* sections */
@@ -164,7 +161,7 @@ input:focus{border-color:var(--on);outline:none}
 .tl .pt{position:absolute;top:26px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;font-weight:600;white-space:nowrap}
 .tl .pt i{width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid var(--on)}
 .tl .pt.w{top:0;flex-direction:column-reverse;gap:4px}
-.tl .pt.w i{background:var(--red);width:26px;height:26px}
+.tl .pt.w i{background:var(--coral);width:26px;height:26px}
 .tl .pt.a{transform:none;align-items:flex-start}.tl .pt.z{transform:translateX(-100%);align-items:flex-end}
 .msg{background:var(--on);color:#fff;border-radius:16px;padding:14px 16px;font-size:15px}
 .msg.warn{background:#fff;color:var(--on)}
@@ -181,7 +178,7 @@ input:focus{border-color:var(--on);outline:none}
 .sq:hover{transform:scale(1.04)}
 .sq:focus-visible{outline:3px solid var(--coral)}
 .sq[aria-pressed=true]{background:var(--mari);border-color:var(--on)}
-.sq[aria-pressed=true]::after{content:"";position:absolute;inset:14%;border:4px solid var(--red);border-radius:50%;opacity:.8;transform:rotate(-12deg)}
+.sq[aria-pressed=true]::after{content:"";position:absolute;inset:14%;border:3px solid var(--on);border-radius:50%;opacity:.6;transform:rotate(-12deg)}
 .sq.win{background:var(--lime)}
 .bres{min-height:28px;margin-top:12px;font-weight:600}
 .conf{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
@@ -250,7 +247,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
 <body>
 <div class="rib">Free shipping both ways across Canada · <b>No deposit</b> · Pay once, film all weekend</div>
 <div class="nav"><div>
-  <a class="logo" href="#top"><i></i>Handheld Vows</a>
+  <a class="logo" href="#top">Handheld Vows</a>
   <a class="l" href="#how">How it works</a>
   <a class="l" href="#book">Packages</a>
   <a class="l" href="#bingo">Shot list</a>
@@ -264,7 +261,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
       <h1>Your wedding, filmed by <em>your</em> people.</h1>
       <p class="sub">We ship a real 4K camcorder to your door. Your friends and family pass it around all weekend. Our editors turn it into the home movie you’ll rewatch every anniversary.</p>
       <div class="row">
-        <a class="btn" href="#book"><span class="dot"></span>Check your date</a>
+        <a class="btn" href="#book">Check your date</a>
         <a class="btn alt" href="#book">Packages from C$1,039</a>
       </div>
       <ul class="trust"><li>Free shipping both ways</li><li>No deposit</li><li>Edited by real humans</li></ul>
@@ -298,11 +295,10 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
           <circle cx="58" cy="220" r="34" fill="url(#gl)"/>
           <ellipse cx="46" cy="206" rx="10" ry="6" fill="#fff" opacity=".7" transform="rotate(-30 46 206)"/>
           <!-- top bits -->
-          <circle cx="200" cy="148" r="10" fill="#ff3b30"><animate attributeName="opacity" values="1;.3;1" dur="1.4s" repeatCount="indefinite"/></circle>
           <rect x="150" y="186" width="80" height="34" rx="8" fill="#ffb627"/>
           <text x="190" y="209" text-anchor="middle" font-family="Inter Tight,Arial" font-weight="700" font-size="17" fill="#141210">4K</text>
           <!-- sticker -->
-          <g transform="rotate(-7 175 270)"><rect x="112" y="242" width="128" height="50" rx="6" fill="#fff"/><text x="176" y="262" text-anchor="middle" font-family="Caveat,cursive" font-weight="600" font-size="16" fill="#141210">press red,</text><text x="176" y="282" text-anchor="middle" font-family="Caveat,cursive" font-weight="600" font-size="16" fill="#141210">hand to a friend</text></g>
+          <g transform="rotate(-7 175 270)"><rect x="112" y="242" width="128" height="50" rx="6" fill="#fff"/><text x="176" y="262" text-anchor="middle" font-family="Caveat,cursive" font-weight="600" font-size="16" fill="#141210">point, shoot,</text><text x="176" y="282" text-anchor="middle" font-family="Caveat,cursive" font-weight="600" font-size="16" fill="#141210">pass it on</text></g>
           <!-- hinge + screen -->
           <rect x="384" y="150" width="22" height="90" rx="8" fill="#16120f"/>
           <g transform="translate(400 74)">
@@ -310,7 +306,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
             <rect x="-8" y="-8" width="250" height="176" rx="16" fill="none" stroke="#5a5048" stroke-width="2" opacity=".6"/>
             <g clip-path="url(#scr)">
               <g id="scn" class="scn"></g>
-              <text x="12" y="22" font-family="Inter Tight,Arial" font-weight="700" font-size="13" fill="#fff">● REC</text>
+              <text x="12" y="22" font-family="Inter Tight,Arial" font-weight="700" font-size="13" fill="#fff">JUN 14 2027</text>
               <text id="tc" x="222" y="22" text-anchor="end" font-family="Inter Tight,Arial" font-weight="600" font-size="12" fill="#fff" style="font-variant-numeric:tabular-nums">00:00:00</text>
               <rect x="0" y="126" width="234" height="34" fill="#000" opacity=".45"/>
               <text id="who" x="12" y="148" font-family="Inter Tight,Arial" font-weight="600" font-size="14" fill="#fff"></text>
@@ -401,7 +397,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
       <div class="tl" id="tl" hidden></div>
       <dl id="dl"></dl>
       <div class="msg warn" id="msg">Pick your wedding date to see when your kit arrives.</div>
-      <button class="btn" type="button" id="req"><span class="dot"></span>Request this date</button>
+      <button class="btn" type="button" id="req">Request this date</button>
       <span class="fine2">No deposit. Free shipping both ways. Two-camera dates are confirmed by hand.</span>
     </aside>
   </div>
@@ -441,7 +437,6 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
     <text x="40" y="96" font-family="Inter Tight,Arial" font-weight="700" font-size="22" fill="#141210">Handheld</text>
     <text x="40" y="122" font-family="Inter Tight,Arial" font-weight="700" font-size="22" fill="#141210">Vows</text>
     <text x="40" y="168" font-family="Caveat,cursive" font-weight="600" font-size="24" fill="#141210">for you two ♥</text>
-    <circle cx="232" cy="150" r="14" fill="#ff3b30"/>
   </svg>
 </div></section>
 
@@ -488,11 +483,11 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
 <section class="cta">
   <h2>Hand the camera to the people who <em>love</em> you.</h2>
   <p>Dates are limited while we grow. Check yours now and we’ll hold your kit while you decide.</p>
-  <a class="btn" href="#book"><span class="dot"></span>Check your date</a>
+  <a class="btn" href="#book">Check your date</a>
 </section>
 
 <footer><div class="in">
-  <div><a class="logo" href="#top"><i></i>Handheld Vows</a><p style="color:var(--soft);margin-top:10px;max-width:34ch">Camcorder rental and wedding film editing for couples across Canada.</p></div>
+  <div><a class="logo" href="#top">Handheld Vows</a><p style="color:var(--soft);margin-top:10px;max-width:34ch">Camcorder rental and wedding film editing for couples across Canada.</p></div>
   <div><b>Contact</b>hello@handheldvows.example<br>604-555-0142</div>
   <div><b>Explore</b><a href="#how">How it works</a><br><a href="#book">Packages</a><br><a href="#faq">Questions</a></div>
   <div><b>Policies</b><a href="#terms">Rental agreement</a><br><a href="#policies">Cancellations</a><br>Privacy notice (soon)</div>
@@ -536,21 +531,21 @@ const tkh=tk.map(t=>`<span>${t}</span>`).join('');$('tick').innerHTML=tkh+tkh;
 
 /* ---------- steps ---------- */
 const steps=[
- ['Book your date','Pick a package and pay online. No deposit.','var(--sky)','<rect x="10" y="14" width="52" height="48" rx="8" fill="#fff" stroke="#141210" stroke-width="3"/><rect x="10" y="14" width="52" height="14" rx="6" fill="#141210"/><circle cx="44" cy="46" r="7" fill="#ff3b30"/>'],
+ ['Book your date','Pick a package and pay online. No deposit.','var(--sky)','<rect x="10" y="14" width="52" height="48" rx="8" fill="#fff" stroke="#141210" stroke-width="3"/><rect x="10" y="14" width="52" height="14" rx="6" fill="#141210"/><rect x="36" y="38" width="16" height="16" rx="3" fill="#ff8a5b"/>'],
  ['Get the kit','It lands a few days early, tested and charged.','var(--mari)','<rect x="8" y="22" width="56" height="40" rx="8" fill="#141210"/><rect x="26" y="12" width="20" height="14" rx="4" fill="none" stroke="#141210" stroke-width="4"/><rect x="18" y="34" width="36" height="8" rx="3" fill="#ff8a5b"/>'],
- ['Pass it around','Getting ready to last song. Anyone can film.','var(--rose)','<rect x="6" y="24" width="40" height="28" rx="8" fill="#141210"/><circle cx="12" cy="38" r="9" fill="#141210"/><circle cx="12" cy="38" r="4" fill="#bfe2f3"/><rect x="46" y="22" width="20" height="24" rx="3" fill="#fff" stroke="#141210" stroke-width="2"/><circle cx="36" cy="30" r="3" fill="#ff3b30"/>'],
+ ['Pass it around','Getting ready to last song. Anyone can film.','var(--rose)','<rect x="6" y="24" width="40" height="28" rx="8" fill="#141210"/><circle cx="12" cy="38" r="9" fill="#141210"/><circle cx="12" cy="38" r="4" fill="#bfe2f3"/><rect x="46" y="22" width="20" height="24" rx="3" fill="#fff" stroke="#141210" stroke-width="2"/>'],
  ['Send it back','Prepaid label. Leave the clips on the card.','var(--sage)','<rect x="8" y="24" width="44" height="30" rx="4" fill="#fff" stroke="#141210" stroke-width="3"/><path d="M52 32h10l6 10v12H52z" fill="#141210"/><circle cx="20" cy="58" r="6" fill="#141210"/><circle cx="58" cy="58" r="6" fill="#141210"/>'],
  ['Watch your film','An edited home movie plus every clip.','var(--coral)','<rect x="6" y="12" width="60" height="42" rx="8" fill="#141210"/><path d="M30 24v18l15-9z" fill="#fff"/><rect x="12" y="58" width="48" height="5" rx="2.5" fill="#141210"/>']];
 $('steps').innerHTML=steps.map((s,i)=>`<div class="stp" style="background:${s[2]}"><span class="num">${i+1}</span><svg viewBox="0 0 72 72" aria-hidden="true">${s[3]}</svg><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
 
 /* ---------- kit ---------- */
 const kit=[
- ['Sony 4K camcorder','×1','<rect x="10" y="30" width="70" height="50" rx="10" fill="#141210"/><circle cx="10" cy="55" r="18" fill="#141210"/><circle cx="10" cy="55" r="9" fill="#bfe2f3"/><rect x="82" y="26" width="30" height="40" rx="4" fill="#f7a1bd"/><circle cx="66" cy="40" r="5" fill="#ff3b30"/>','#bfe2f3'],
+ ['Sony 4K camcorder','×1','<rect x="10" y="30" width="70" height="50" rx="10" fill="#141210"/><circle cx="10" cy="55" r="18" fill="#141210"/><circle cx="10" cy="55" r="9" fill="#bfe2f3"/><rect x="82" y="26" width="30" height="40" rx="4" fill="#f7a1bd"/>','#bfe2f3'],
  ['Batteries, charged','×3',[0,1,2].map(i=>`<rect x="${14+i*32}" y="24" width="26" height="62" rx="5" fill="#141210"/><rect x="${18+i*32}" y="${34+i*8}" width="18" height="${44-i*8}" rx="2" fill="#e2f26f"/>`).join(''),'#ffb627'],
  ['256 GB memory card','×1','<path d="M30 20h48l14 14v56H30z" fill="#141210"/><rect x="40" y="26" width="6" height="16" fill="#ffb627"/><rect x="50" y="26" width="6" height="16" fill="#ffb627"/><rect x="60" y="26" width="6" height="16" fill="#ffb627"/>','#f7a1bd'],
  ['Power adapter','×1','<rect x="34" y="40" width="40" height="34" rx="6" fill="#141210"/><path d="M74 57q30 0 30 24" fill="none" stroke="#141210" stroke-width="5"/><rect x="42" y="26" width="5" height="16" fill="#141210"/><rect x="60" y="26" width="5" height="16" fill="#141210"/>','#b4c9a8'],
  ['Protective hard case','×1','<rect x="14" y="30" width="92" height="60" rx="10" fill="#141210"/><rect x="44" y="18" width="32" height="16" rx="5" fill="none" stroke="#141210" stroke-width="6"/><rect x="26" y="52" width="10" height="16" rx="2" fill="#ff8a5b"/><rect x="84" y="52" width="10" height="16" rx="2" fill="#ff8a5b"/>','#e2f26f'],
- ['Shot list and quick-start card','×1','<rect x="22" y="18" width="76" height="80" rx="6" fill="#fff" stroke="#141210" stroke-width="4"/><circle cx="42" cy="40" r="8" fill="#ff3b30"/><rect x="56" y="36" width="30" height="6" rx="3" fill="#141210"/><rect x="34" y="58" width="52" height="6" rx="3" fill="#141210"/><rect x="34" y="72" width="40" height="6" rx="3" fill="#141210"/>','#ff8a5b']];
+ ['Shot list and quick-start card','×1','<rect x="22" y="18" width="76" height="80" rx="6" fill="#fff" stroke="#141210" stroke-width="4"/><rect x="34" y="32" width="16" height="16" rx="3" fill="#ff8a5b"/><rect x="56" y="36" width="30" height="6" rx="3" fill="#141210"/><rect x="34" y="58" width="52" height="6" rx="3" fill="#141210"/><rect x="34" y="72" width="40" height="6" rx="3" fill="#141210"/>','#ff8a5b']];
 $('kit').innerHTML=kit.map(k=>`<div class="ki"><span class="x">${k[1]}</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="${k[3]}"/>${k[2]}</svg><b>${k[0]}</b></div>`).join('');
 
 /* ---------- bingo ---------- */
@@ -564,15 +559,15 @@ function drawBingo(){
   $('bres').textContent=win.length?`Bingo! ${win.length>1?win.length+' lines. ':''}Your guests are going to have a field day.`:`${on.size} of 16 marked. Keep going.`;
   if(win.length>won)confetti();won=win.length}
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.sq');if(!b)return;const i=+b.dataset.i;on.has(i)?on.delete(i):on.add(i);drawBingo();$('grid').querySelector(`[data-i="${i}"]`).focus()});
-function confetti(){if(reduce)return;const c=$('conf'),cols=['#ffb627','#f7a1bd','#bfe2f3','#e2f26f','#ff8a5b','#ff3b30'];
-  c.innerHTML=[...Array(70)].map((_,i)=>`<i style="left:${Math.random()*100}%;background:${cols[i%6]};--x:${(Math.random()*160-80).toFixed(0)}px;--r:${(Math.random()*720).toFixed(0)}deg;animation-delay:${(Math.random()*.4).toFixed(2)}s"></i>`).join('');
+function confetti(){if(reduce)return;const c=$('conf'),cols=['#ffb627','#f7a1bd','#bfe2f3','#e2f26f','#ff8a5b'];
+  c.innerHTML=[...Array(70)].map((_,i)=>`<i style="left:${Math.random()*100}%;background:${cols[i%cols.length]};--x:${(Math.random()*160-80).toFixed(0)}px;--r:${(Math.random()*720).toFixed(0)}deg;animation-delay:${(Math.random()*.4).toFixed(2)}s"></i>`).join('');
   setTimeout(()=>{c.innerHTML=''},2200)}
 drawBingo();
 
 /* ---------- booking ---------- */
 const st={two:false,pre:false,sent:false,ad:new Set(),xd:0};
 const ADS=[
- {id:'snap',n:'Digital camera',d:'For stills between clips',p:105,s:'<rect x="4" y="12" width="36" height="24" rx="5" fill="#141210"/><rect x="10" y="8" width="10" height="6" rx="2" fill="#141210"/><circle cx="22" cy="24" r="8" fill="#bfe2f3" stroke="#fff" stroke-width="2"/><circle cx="34" cy="17" r="2" fill="#ff3b30"/>'},
+ {id:'snap',n:'Digital camera',d:'For stills between clips',p:105,s:'<rect x="4" y="12" width="36" height="24" rx="5" fill="#141210"/><rect x="10" y="8" width="10" height="6" rx="2" fill="#141210"/><circle cx="22" cy="24" r="8" fill="#bfe2f3" stroke="#fff" stroke-width="2"/>'},
  {id:'pod',n:'Tall tripod',d:'Locks in the whole ceremony',p:45,s:'<rect x="14" y="4" width="16" height="10" rx="3" fill="#141210"/><path d="M22 14v10M22 24l-12 16M22 24l12 16M22 24v16" stroke="#141210" stroke-width="3" stroke-linecap="round"/>'},
  {id:'mic',n:'Mini microphone',d:'Crystal-clear speeches',p:70,s:'<rect x="16" y="4" width="12" height="20" rx="6" fill="#141210"/><path d="M11 18a11 11 0 0 0 22 0M22 29v9M15 40h14" fill="none" stroke="#141210" stroke-width="3" stroke-linecap="round"/><path d="M18 10h8M18 15h8" stroke="#ffb627" stroke-width="2"/>'}];
 $('ads').innerHTML=ADS.map(a=>`<button type="button" class="ad" id="ad-${a.id}" data-id="${a.id}" aria-pressed="false"><svg viewBox="0 0 44 44" aria-hidden="true">${a.s}</svg><b>${a.n}</b><small>${a.d}</small><span class="ap">+C$${a.p}</span></button>`).join('');
