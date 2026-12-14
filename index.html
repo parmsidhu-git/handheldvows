@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Handheld Vows</title>
+<title>Wedding Camcorder Rental in Canada | Handheld Vows</title>
 <meta name="claude:search" content="A playful landing page for a wedding camcorder rental and film editing service. Visitors pass an illustrated camcorder between guests, play shot-list bingo, compare packages, pick a wedding date on an availability calendar and request a booking with a live total and kit delivery timeline. Bright marigold, pink and sky colour fields with hand-drawn notes, like a home-video wedding brand site.">
-<meta name="description" content="Rent a 4K camcorder for your wedding. Your guests film the weekend, our editors make your wedding home movie. Free shipping both ways across Canada, from C$1,039.">
+<meta name="description" content="Wedding camcorder rental shipped anywhere in Canada. Your guests film the weekend on a 4K camcorder, our editors make your wedding film. Free shipping both ways, from C$1,039.">
 <link rel="canonical" href="https://handheldvows.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://handheldvows.com/">
@@ -22,8 +22,7 @@
 <meta property="og:site_name" content="Handheld Vows">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"Handheld Vows wedding camcorder rental and film","description":"A 4K camcorder kit shipped to your wedding, filmed by your guests and edited into a wedding home movie. Free shipping both ways across Canada.","brand":{"@type":"Brand","name":"Handheld Vows"},
-"offers":[{"@type":"Offer","name":"The Single Take","price":"1039","priceCurrency":"CAD","url":"https://handheldvows.com/#book","areaServed":"CA"},{"@type":"Offer","name":"The Double Take","price":"1409","priceCurrency":"CAD","url":"https://handheldvows.com/#book","areaServed":"CA"}]}
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://handheldvows.com/#org", "name": "Handheld Vows", "url": "https://handheldvows.com/", "logo": "https://handheldvows.com/icon-512.png", "email": "contact@handheldvows.com", "areaServed": {"@type": "Country", "name": "Canada"}}, {"@type": "WebSite", "@id": "https://handheldvows.com/#site", "url": "https://handheldvows.com/", "name": "Handheld Vows", "publisher": {"@id": "https://handheldvows.com/#org"}, "inLanguage": "en-CA"}, {"@type": "Service", "name": "Wedding camcorder rental and wedding film editing", "serviceType": "Wedding video camera rental", "provider": {"@id": "https://handheldvows.com/#org"}, "areaServed": {"@type": "Country", "name": "Canada"}, "offers": [{"@type": "Offer", "name": "The Single Take", "price": "1039", "priceCurrency": "CAD", "url": "https://handheldvows.com/#book"}, {"@type": "Offer", "name": "The Double Take", "price": "1409", "priceCurrency": "CAD", "url": "https://handheldvows.com/#book"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who should look after the camera?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one person you trust, like a sibling or your best friend. They can pass it around to other guests. We include a quick-start card and a one-minute video to watch before the weekend."}}, {"@type": "Question", "name": "What if the camera stops working?", "acceptedAnswer": {"@type": "Answer", "text": "Keep the memory card in, try the spare battery and call or text us. We’ll arrange a replacement and can send a private link so guests can upload phone clips meanwhile. If we can’t get you a working kit in time for your event, that package is refunded in full."}}, {"@type": "Question", "name": "When do we get our film?", "acceptedAnswer": {"@type": "Answer", "text": "Your organized original clips arrive within 10 business days of the kit coming back, and your first cut within five weeks. Exact dates are on your order before you pay."}}, {"@type": "Question", "name": "Can we ask for changes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. One round of minor revisions per film is included. Send your notes together within seven days of the first cut. You can tell us up front who or what to look out for."}}, {"@type": "Question", "name": "Is our footage private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We only use it to make your film, and always ask separately before using any of it as a sample or on social media."}}, {"@type": "Question", "name": "How long can we download our files?", "acceptedAnswer": {"@type": "Answer", "text": "Private links stay open for 90 days after delivery. Download and back up everything during that time."}}, {"@type": "Question", "name": "Is there a security deposit?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay the package price in full when you book, with no deposit."}}, {"@type": "Question", "name": "Will every moment be captured?", "acceptedAnswer": {"@type": "Answer", "text": "Your film is made from whatever your guests choose to record, so we can’t promise a specific moment or full ceremony coverage. Brief your camera person on what matters most."}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -192,6 +191,10 @@ input:focus{border-color:var(--on);outline:none}
 .fine2{font-size:14px}
 .btn:disabled{cursor:not-allowed;background:#6b645c;border-color:#6b645c;box-shadow:none;transform:none}
 
+.gl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.gl a{display:flex;align-items:center;min-height:72px;padding:16px 20px;border:2px solid var(--rule);border-radius:18px;background:var(--card);color:var(--ink);font-weight:600;font-size:18px;text-decoration:none}
+.gl a:hover{border-color:var(--ink)}
+.gl a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 /* calendar */
 .calw{border:2px solid #e4dacb;border-radius:20px;padding:12px}
 .pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -332,7 +335,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
   <div class="in">
     <div class="txt">
       <h1>Your wedding, filmed by <em>your</em> people.</h1>
-      <p class="sub">We ship a real 4K camcorder to your door. Your friends and family pass it around all weekend. Our editors turn it into the home movie you’ll rewatch every anniversary.</p>
+      <p class="sub">We ship a real 4K wedding camcorder anywhere in Canada. Your friends and family pass it around all weekend. Our editors turn it into the home movie you’ll rewatch every anniversary.</p>
       <div class="row">
         <a class="btn" href="#book">Check your date</a>
         <a class="btn alt" href="#book">Packages from C$1,039</a>
@@ -421,7 +424,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
 
 <section class="sec" id="how" style="padding-top:0"><div class="in">
   <div class="head"><h2>Five steps. Zero film crew.</h2><p>The people who know your family best do the filming. We handle the rest, door to door.</p></div>
-  <div class="steps" id="steps"></div>
+  <div class="steps" id="steps"><div class="stp" style="background:var(--sky)"><span class="num">1</span><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="10" y="14" width="52" height="48" rx="8" fill="#fff" stroke="#141210" stroke-width="3"/><rect x="10" y="14" width="52" height="14" rx="6" fill="#141210"/><rect x="36" y="38" width="16" height="16" rx="3" fill="#ff8a5b"/></svg><b>Book your date</b><span>Pick a package and date. We confirm by email.</span></div><div class="stp" style="background:var(--mari)"><span class="num">2</span><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="8" y="22" width="56" height="40" rx="8" fill="#141210"/><rect x="26" y="12" width="20" height="14" rx="4" fill="none" stroke="#141210" stroke-width="4"/><rect x="18" y="34" width="36" height="8" rx="3" fill="#ff8a5b"/></svg><b>Get the kit</b><span>It lands a few days early, tested and charged.</span></div><div class="stp" style="background:var(--rose)"><span class="num">3</span><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="6" y="24" width="40" height="28" rx="8" fill="#141210"/><circle cx="12" cy="38" r="9" fill="#141210"/><circle cx="12" cy="38" r="4" fill="#bfe2f3"/><rect x="46" y="22" width="20" height="24" rx="3" fill="#fff" stroke="#141210" stroke-width="2"/></svg><b>Pass it around</b><span>Getting ready to last song. Anyone can film.</span></div><div class="stp" style="background:var(--sage)"><span class="num">4</span><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="8" y="24" width="44" height="30" rx="4" fill="#fff" stroke="#141210" stroke-width="3"/><path d="M52 32h10l6 10v12H52z" fill="#141210"/><circle cx="20" cy="58" r="6" fill="#141210"/><circle cx="58" cy="58" r="6" fill="#141210"/></svg><b>Send it back</b><span>Prepaid label. Leave the clips on the card.</span></div><div class="stp" style="background:var(--coral)"><span class="num">5</span><svg viewBox="0 0 72 72" aria-hidden="true"><rect x="6" y="12" width="60" height="42" rx="8" fill="#141210"/><path d="M30 24v18l15-9z" fill="#fff"/><rect x="12" y="58" width="48" height="5" rx="2.5" fill="#141210"/></svg><b>Watch your film</b><span>An edited home movie plus every clip.</span></div></div>
 </div></section>
 
 <section class="book sec" id="book"><div class="in">
@@ -505,7 +508,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
 
 <section class="sec" style="padding-top:0"><div class="in">
   <div class="head"><h2>One case. Everything in it.</h2><p>Tested, charged and packed before it ships. It arrives a few days early so you can practise, and goes back with a prepaid label.</p></div>
-  <div class="kit" id="kit"></div>
+  <div class="kit" id="kit"><div class="ki"><span class="x">×1</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="#bfe2f3"/><rect x="10" y="30" width="70" height="50" rx="10" fill="#141210"/><circle cx="10" cy="55" r="18" fill="#141210"/><circle cx="10" cy="55" r="9" fill="#bfe2f3"/><rect x="82" y="26" width="30" height="40" rx="4" fill="#f7a1bd"/></svg><b>Sony 4K camcorder</b></div><div class="ki"><span class="x">×3</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="#ffb627"/><rect x="14" y="24" width="26" height="62" rx="5" fill="#141210"/><rect x="18" y="34" width="18" height="44" rx="2" fill="#e2f26f"/><rect x="46" y="24" width="26" height="62" rx="5" fill="#141210"/><rect x="50" y="42" width="18" height="36" rx="2" fill="#e2f26f"/><rect x="78" y="24" width="26" height="62" rx="5" fill="#141210"/><rect x="82" y="50" width="18" height="28" rx="2" fill="#e2f26f"/></svg><b>Batteries, charged</b></div><div class="ki"><span class="x">×1</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="#f7a1bd"/><path d="M30 20h48l14 14v56H30z" fill="#141210"/><rect x="40" y="26" width="6" height="16" fill="#ffb627"/><rect x="50" y="26" width="6" height="16" fill="#ffb627"/><rect x="60" y="26" width="6" height="16" fill="#ffb627"/></svg><b>256 GB memory card</b></div><div class="ki"><span class="x">×1</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="#b4c9a8"/><rect x="34" y="40" width="40" height="34" rx="6" fill="#141210"/><path d="M74 57q30 0 30 24" fill="none" stroke="#141210" stroke-width="5"/><rect x="42" y="26" width="5" height="16" fill="#141210"/><rect x="60" y="26" width="5" height="16" fill="#141210"/></svg><b>Power adapter</b></div><div class="ki"><span class="x">×1</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="#e2f26f"/><rect x="14" y="30" width="92" height="60" rx="10" fill="#141210"/><rect x="44" y="18" width="32" height="16" rx="5" fill="none" stroke="#141210" stroke-width="6"/><rect x="26" y="52" width="10" height="16" rx="2" fill="#ff8a5b"/><rect x="84" y="52" width="10" height="16" rx="2" fill="#ff8a5b"/></svg><b>Protective hard case</b></div><div class="ki"><span class="x">×1</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="#ff8a5b"/><rect x="22" y="18" width="76" height="80" rx="6" fill="#fff" stroke="#141210" stroke-width="4"/><rect x="34" y="32" width="16" height="16" rx="3" fill="#ff8a5b"/><rect x="56" y="36" width="30" height="6" rx="3" fill="#141210"/><rect x="34" y="58" width="52" height="6" rx="3" fill="#141210"/><rect x="34" y="72" width="40" height="6" rx="3" fill="#141210"/></svg><b>Shot list and quick-start card</b></div></div>
   <div class="inc"><span>Organized original clips</span><span>Private digital delivery</span><span>One round of revisions per film</span><span>One-minute guide for your camera person</span><span>Weekend help line during your event</span></div>
 </div></section>
 
@@ -523,6 +526,16 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
     <text x="40" y="122" font-family="Inter Tight,Arial" font-weight="700" font-size="22" fill="#141210">Vows</text>
     <text x="40" y="168" font-family="Caveat,cursive" font-weight="600" font-size="24" fill="#141210">for you two ♥</text>
   </svg>
+</div></section>
+
+<section class="sec" id="guides" style="padding-bottom:0"><div class="in">
+  <div class="head"><h2>Planning your wedding video</h2><p>Free guides for couples filming their own wedding.</p></div>
+  <ul class="gl">
+    <li><a href="/guides/how-to-film-your-own-wedding/">How to film your own wedding</a></li>
+    <li><a href="/guides/wedding-shot-list-for-guests/">The wedding shot list for guests</a></li>
+    <li><a href="/guides/video-guest-book-ideas/">Video guest book ideas</a></li>
+    <li><a href="/guides/wedding-videographer-alternatives/">Wedding videographer alternatives</a></li>
+  </ul>
 </div></section>
 
 <section class="sec" id="faq"><div class="in">
@@ -582,7 +595,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
 <footer><div class="in">
   <div><a class="logo" href="#top">Handheld Vows</a><p style="color:var(--soft);margin-top:10px;max-width:34ch">Camcorder rental and wedding film editing for couples across Canada.</p></div>
   <div><b>Contact</b><a href="mailto:contact@handheldvows.com">contact@handheldvows.com</a><br>We reply within one business day</div>
-  <div><b>Explore</b><a href="#how">How it works</a><br><a href="#book">Packages</a><br><a href="#faq">Questions</a></div>
+  <div><b>Explore</b><a href="#how">How it works</a><br><a href="#book">Packages</a><br><a href="#faq">Questions</a><br><a href="/guides/">Wedding video guides</a></div>
   <div><b>Policies</b><a href="#terms">Rental agreement</a><br><a href="#policies">Cancellations</a><br><a href="privacy.html">Privacy policy</a></div>
   <p class="fine">Prices in CAD before applicable taxes. Bookings are confirmed by email and paid through a secure checkout link.</p>
 </div></footer>
@@ -590,236 +603,6 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
 <div class="mbar"><span><b>From C$1,039</b><br><span style="font-size:13px;opacity:.8">Free shipping both ways</span></span><a class="btn" href="#book">Check your date</a></div>
 <div class="conf" id="conf"></div>
 
-<script>
-{
-const $=id=>document.getElementById(id);
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* ---------- settings: fill these in when you go live (see docs/SETUP.md) ---------- */
-const C={
-  endpoint:'https://script.google.com/macros/s/AKfycbxcQTbpUfQpQRyfjsHAGE3BRHRmkMI7fSyRtYyK6kRfzmDW8-qvYO081W5VEu1A6I42sg/exec', // Google Apps Script web app (contact@amarifilms.com)
-  posthogKey:'phc_qzoYnoqCeJeKAx6iYG6SdpRG5Zc5yiU4ayErwFFM3UKR', // PostHog project key (public by design)
-  posthogHost:'https://us.i.posthog.com',
-  minLeadDays:7,               // earliest bookable date, days from today
-  maxDays:540,                 // how far ahead people can book
-  shipLead:6,                  // kit leaves us this many days before the wedding
-  returnTransit:5              // days from ship-back until the kit is ready again
-};
-function track(ev,props){try{if(window.posthog&&window.posthog.capture)window.posthog.capture(ev,props)}catch(e){}}
-if(C.posthogKey){const ps=document.createElement('script');ps.async=true;ps.src=C.posthogHost.replace('.i.posthog','-assets.i.posthog')+'/static/array.js';
-  ps.onload=()=>{try{window.posthog.init(C.posthogKey,{api_host:C.posthogHost,persistence:'memory',person_profiles:'identified_only',autocapture:false})}catch(e){}};document.head.appendChild(ps)}
-
-/* ---------- hero: pass the camera ---------- */
-const P=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><circle cx="0" cy="-30" r="11"/><path d="M-16 40q2-52 16-58q14 6 16 58z"/></g>`;
-const scenes=[
- {who:'Auntie Jo',t:'4:12 PM',s:`<rect width="234" height="160" fill="#bfe2f3"/><circle cx="190" cy="34" r="20" fill="#ffe08a"/><rect y="112" width="234" height="48" fill="#b4c9a8"/><path d="M70 120v-60a47 47 0 0 1 94 0v60" fill="none" stroke="#fff" stroke-width="10"/>${[78,96,138,156].map((x,i)=>`<circle cx="${x}" cy="${62+i%2*10}" r="7" fill="${i%2?'#f7a1bd':'#ff8a5b'}"/>`).join('')}${P(104,108,1,'#141210')}${P(132,108,1,'#fff')}`},
- {who:'Grandpa Lou',t:'8:40 PM',wob:1,s:`<rect width="234" height="160" fill="#2a1620"/>${[...Array(12)].map((_,i)=>`<circle cx="${(i*41)%234}" cy="${20+(i*29)%70}" r="${4+i%3*3}" fill="${['#ffb627','#f7a1bd','#bfe2f3','#e2f26f'][i%4]}" opacity=".7"/>`).join('')}<circle cx="117" cy="26" r="14" fill="#d8d8d8"/><path d="M117 0v12" stroke="#d8d8d8" stroke-width="2"/><rect y="124" width="234" height="36" fill="#3d2230"/>${P(70,118,1.1,'#ffb627')}${P(160,118,1.1,'#f7a1bd')}${P(116,128,.8,'#bfe2f3')}`},
- {who:'Maya, age 6',t:'9:05 PM',s:`<rect width="234" height="160" fill="#f7a1bd"/><rect x="0" y="96" width="234" height="64" fill="#fff" opacity=".6"/><rect x="60" y="40" width="114" height="40" rx="6" fill="#fff"/><rect x="74" y="14" width="86" height="30" rx="6" fill="#fbf6ee"/><rect x="88" y="-4" width="58" height="22" rx="5" fill="#fff"/><rect x="30" y="70" width="24" height="90" rx="10" fill="#141210"/><rect x="180" y="70" width="24" height="90" rx="10" fill="#141210"/><rect x="0" y="80" width="234" height="6" fill="#141210" opacity=".2"/>`},
- {who:'Mom',t:'7:15 PM',s:`<rect width="234" height="160" fill="#ffb627"/>${[30,80,150,200].map((x,i)=>`<path d="M${x-8} ${50+i%2*10}h16l-3 26h-10z" fill="#fff" opacity=".85"/><path d="M${x} ${76+i%2*10}v40" stroke="#fff" stroke-width="3"/>`).join('')}${P(117,120,1.4,'#141210')}<rect x="128" y="64" width="6" height="26" rx="3" fill="#141210" transform="rotate(25 131 77)"/>`},
- {who:'The best man',t:'11:58 PM',s:`<rect width="234" height="160" fill="#141a2e"/>${[...Array(26)].map((_,i)=>`<path d="M${(i*53)%234} ${(i*37)%110} l${i%2?4:-4} ${i%3?5:-5}" stroke="#ffe08a" stroke-width="2" stroke-linecap="round"/>`).join('')}${P(96,126,1.1,'#fbf6ee')}${P(138,126,1.1,'#fbf6ee')}<circle cx="70" cy="84" r="8" fill="#ffe08a"/><circle cx="164" cy="84" r="8" fill="#ffe08a"/>`}];
-let si=0,auto=null,sec=14*60+3;
-function scene(i){si=i;const s=scenes[i],g=$('scn');
-  g.style.opacity=0;
-  setTimeout(()=>{g.innerHTML=s.s;g.classList.toggle('wob',!!s.wob&&!reduce);$('who').textContent=s.who+' · '+s.t;$('nowWho').textContent=s.who;g.style.opacity=1},reduce?0:180)}
-function next(){scene((si+1)%scenes.length)}
-scene(0);
-let paused=false,hover=false;
-if(!reduce)auto=setInterval(()=>{if(!paused&&!hover)next()},3600);
-const hz=$('pass').closest('.pass').parentElement;
-['pointerenter','focusin'].forEach(ev=>hz.addEventListener(ev,()=>hover=true));
-['pointerleave','focusout'].forEach(ev=>hz.addEventListener(ev,()=>hover=false));
-$('pass').addEventListener('click',()=>{clearInterval(auto);next()});
-$('motion').addEventListener('click',e=>{paused=!paused;document.body.classList.toggle('paused',paused);e.currentTarget.setAttribute('aria-pressed',paused);e.currentTarget.textContent=paused?'Play motion':'Pause motion'});
-setInterval(()=>{sec++;const h=String(Math.floor(sec/3600)).padStart(2,'0'),m=String(Math.floor(sec/60)%60).padStart(2,'0'),s=String(sec%60).padStart(2,'0');$('tc').textContent=`${h}:${m}:${s}`},1000);
-
-/* ---------- mobile bar: hide while a CTA is already on screen ---------- */
-const vis=new Set();
-const mbObs=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));document.querySelector('.mbar').classList.toggle('show',!vis.size)});
-['top','book'].forEach(id=>mbObs.observe($(id)));mbObs.observe(document.querySelector('.cta'));
-
-/* ---------- ticker ---------- */
-const tk=['Grandpa’s dance moves','The flower girl’s review of the cake','Speech, take two','The 1 a.m. pizza run','Your dad tearing up (he’ll deny it)','The sparkler exit','Getting-ready chaos','Every “say something to the couple!”'];
-const tkh=tk.map(t=>`<span>${t}</span>`).join('');$('tick').innerHTML=tkh+tkh;
-
-/* ---------- steps ---------- */
-const steps=[
- ['Book your date','Pick a package and pay online. No deposit.','var(--sky)','<rect x="10" y="14" width="52" height="48" rx="8" fill="#fff" stroke="#141210" stroke-width="3"/><rect x="10" y="14" width="52" height="14" rx="6" fill="#141210"/><rect x="36" y="38" width="16" height="16" rx="3" fill="#ff8a5b"/>'],
- ['Get the kit','It lands a few days early, tested and charged.','var(--mari)','<rect x="8" y="22" width="56" height="40" rx="8" fill="#141210"/><rect x="26" y="12" width="20" height="14" rx="4" fill="none" stroke="#141210" stroke-width="4"/><rect x="18" y="34" width="36" height="8" rx="3" fill="#ff8a5b"/>'],
- ['Pass it around','Getting ready to last song. Anyone can film.','var(--rose)','<rect x="6" y="24" width="40" height="28" rx="8" fill="#141210"/><circle cx="12" cy="38" r="9" fill="#141210"/><circle cx="12" cy="38" r="4" fill="#bfe2f3"/><rect x="46" y="22" width="20" height="24" rx="3" fill="#fff" stroke="#141210" stroke-width="2"/>'],
- ['Send it back','Prepaid label. Leave the clips on the card.','var(--sage)','<rect x="8" y="24" width="44" height="30" rx="4" fill="#fff" stroke="#141210" stroke-width="3"/><path d="M52 32h10l6 10v12H52z" fill="#141210"/><circle cx="20" cy="58" r="6" fill="#141210"/><circle cx="58" cy="58" r="6" fill="#141210"/>'],
- ['Watch your film','An edited home movie plus every clip.','var(--coral)','<rect x="6" y="12" width="60" height="42" rx="8" fill="#141210"/><path d="M30 24v18l15-9z" fill="#fff"/><rect x="12" y="58" width="48" height="5" rx="2.5" fill="#141210"/>']];
-$('steps').innerHTML=steps.map((s,i)=>`<div class="stp" style="background:${s[2]}"><span class="num">${i+1}</span><svg viewBox="0 0 72 72" aria-hidden="true">${s[3]}</svg><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
-
-/* ---------- kit ---------- */
-const kit=[
- ['Sony 4K camcorder','×1','<rect x="10" y="30" width="70" height="50" rx="10" fill="#141210"/><circle cx="10" cy="55" r="18" fill="#141210"/><circle cx="10" cy="55" r="9" fill="#bfe2f3"/><rect x="82" y="26" width="30" height="40" rx="4" fill="#f7a1bd"/>','#bfe2f3'],
- ['Batteries, charged','×3',[0,1,2].map(i=>`<rect x="${14+i*32}" y="24" width="26" height="62" rx="5" fill="#141210"/><rect x="${18+i*32}" y="${34+i*8}" width="18" height="${44-i*8}" rx="2" fill="#e2f26f"/>`).join(''),'#ffb627'],
- ['256 GB memory card','×1','<path d="M30 20h48l14 14v56H30z" fill="#141210"/><rect x="40" y="26" width="6" height="16" fill="#ffb627"/><rect x="50" y="26" width="6" height="16" fill="#ffb627"/><rect x="60" y="26" width="6" height="16" fill="#ffb627"/>','#f7a1bd'],
- ['Power adapter','×1','<rect x="34" y="40" width="40" height="34" rx="6" fill="#141210"/><path d="M74 57q30 0 30 24" fill="none" stroke="#141210" stroke-width="5"/><rect x="42" y="26" width="5" height="16" fill="#141210"/><rect x="60" y="26" width="5" height="16" fill="#141210"/>','#b4c9a8'],
- ['Protective hard case','×1','<rect x="14" y="30" width="92" height="60" rx="10" fill="#141210"/><rect x="44" y="18" width="32" height="16" rx="5" fill="none" stroke="#141210" stroke-width="6"/><rect x="26" y="52" width="10" height="16" rx="2" fill="#ff8a5b"/><rect x="84" y="52" width="10" height="16" rx="2" fill="#ff8a5b"/>','#e2f26f'],
- ['Shot list and quick-start card','×1','<rect x="22" y="18" width="76" height="80" rx="6" fill="#fff" stroke="#141210" stroke-width="4"/><rect x="34" y="32" width="16" height="16" rx="3" fill="#ff8a5b"/><rect x="56" y="36" width="30" height="6" rx="3" fill="#141210"/><rect x="34" y="58" width="52" height="6" rx="3" fill="#141210"/><rect x="34" y="72" width="40" height="6" rx="3" fill="#141210"/>','#ff8a5b']];
-$('kit').innerHTML=kit.map(k=>`<div class="ki"><span class="x">${k[1]}</span><svg viewBox="0 0 120 110" aria-hidden="true"><circle cx="60" cy="56" r="52" fill="${k[3]}"/>${k[2]}</svg><b>${k[0]}</b></div>`).join('');
-
-/* ---------- bingo ---------- */
-const sq=['First kiss','Ring bearer goes rogue','Grandma on the dance floor','Dad tears up','Best man’s speech','Cutting the cake','Bouquet toss','Sparkler exit','A message to the couple','Getting-ready chaos','The first look','Conga line','Shoes come off','Late-night snack','Happy crying','Your grand entrance'];
-const on=new Set([0,5]);
-const lines=[];for(let r=0;r<4;r++){lines.push([0,1,2,3].map(c=>r*4+c));lines.push([0,1,2,3].map(c=>c*4+r))}lines.push([0,5,10,15],[3,6,9,12]);
-let won=0;
-function drawBingo(){
-  const win=lines.filter(l=>l.every(i=>on.has(i))),w=new Set(win.flat());
-  $('grid').innerHTML=sq.map((t,i)=>`<button type="button" class="sq${w.has(i)?' win':''}" data-i="${i}" aria-pressed="${on.has(i)}">${t}</button>`).join('');
-  $('bres').textContent=win.length?`Bingo! ${win.length>1?win.length+' lines. ':''}Your guests are going to have a field day.`:`${on.size} of 16 marked. Keep going.`;
-  if(win.length>won)confetti();won=win.length}
-$('grid').addEventListener('click',e=>{const b=e.target.closest('.sq');if(!b)return;const i=+b.dataset.i;on.has(i)?on.delete(i):on.add(i);drawBingo();$('grid').querySelector(`[data-i="${i}"]`).focus()});
-function confetti(){if(reduce)return;const c=$('conf'),cols=['#ffb627','#f7a1bd','#bfe2f3','#e2f26f','#ff8a5b'];
-  c.innerHTML=[...Array(70)].map((_,i)=>`<i style="left:${Math.random()*100}%;background:${cols[i%cols.length]};--x:${(Math.random()*160-80).toFixed(0)}px;--r:${(Math.random()*720).toFixed(0)}deg;animation-delay:${(Math.random()*.4).toFixed(2)}s"></i>`).join('');
-  setTimeout(()=>{c.innerHTML=''},2200)}
-drawBingo();
-
-/* ---------- booking ---------- */
-const st={two:false,pre:false,status:'',sentTo:'',ad:new Set(),xd:0,d1:null,d3:null,which:'d1'};
-const ADS=[
- {id:'snap',n:'Digital camera',d:'For stills between clips',p:105,s:'<rect x="4" y="12" width="36" height="24" rx="5" fill="#141210"/><rect x="10" y="8" width="10" height="6" rx="2" fill="#141210"/><circle cx="22" cy="24" r="8" fill="#bfe2f3" stroke="#fff" stroke-width="2"/>'},
- {id:'pod',n:'Tall tripod',d:'Locks in the whole ceremony',p:45,s:'<rect x="14" y="4" width="16" height="10" rx="3" fill="#141210"/><path d="M22 14v10M22 24l-12 16M22 24l12 16M22 24v16" stroke="#141210" stroke-width="3" stroke-linecap="round"/>'},
- {id:'mic',n:'Mini microphone',d:'Crystal-clear speeches',p:70,s:'<rect x="16" y="4" width="12" height="20" rx="6" fill="#141210"/><path d="M11 18a11 11 0 0 0 22 0M22 29v9M15 40h14" fill="none" stroke="#141210" stroke-width="3" stroke-linecap="round"/><path d="M18 10h8M18 15h8" stroke="#ffb627" stroke-width="2"/>'}];
-$('ads').innerHTML=ADS.map(a=>`<button type="button" class="ad" id="ad-${a.id}" data-id="${a.id}" aria-pressed="false"><svg viewBox="0 0 44 44" aria-hidden="true">${a.s}</svg><b>${a.n}</b><small>${a.d}</small><span class="ap">+C$${a.p}</span></button>`).join('');
-const adSum=()=>ADS.filter(a=>st.ad.has(a.id)).reduce((t,a)=>t+a.p,0);
-const total=()=>(st.two?1409:1039)+(st.pre?370:0)+adSum()+st.xd*35;
-const parse=v=>{if(!v)return null;const[y,m,d]=v.split('-').map(Number);return new Date(y,m-1,d)};
-const add=(d,n)=>{const r=new Date(d);r.setDate(r.getDate()+n);return r};
-const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-const fmt=d=>d.toLocaleDateString('en-CA',{weekday:'short',month:'short',day:'numeric'});
-const sh=d=>d.toLocaleDateString('en-CA',{month:'short',day:'numeric'});
-const days=(a,b)=>Math.round((b-a)/864e5);
-const today=new Date();today.setHours(0,0,0,0);
-const earliest=()=>add(today,C.minLeadDays),latest=()=>add(today,C.maxDays);
-const retOf=(d,xd)=>{let r=add(d,1+xd);while(r.getDay()===0||r.getDay()===6)r=add(r,1);return r};
-
-/* availability: AV.used maps yyyy-mm-dd to cameras already out that day */
-const AV={live:false,err:false,inv:0,used:{}};
-function freeFor(d,need,xd){if(!AV.live)return true;const a=add(d,-C.shipLead),b=add(retOf(d,xd),C.returnTransit);
-  for(let x=new Date(a);x<=b;x=add(x,1))if((AV.used[iso(x)]||0)+need>AV.inv)return false;return true}
-function dayState(d){const need=st.two?2:1,xd=st.which==='d1'?st.xd:0;
-  if(d<earliest()||d>latest())return'off';if(!freeFor(d,need,xd))return'full';if(AV.live&&!freeFor(d,need+1,xd))return'few';return'open'}
-
-/* calendar */
-let vm=new Date(earliest().getFullYear(),earliest().getMonth(),1);
-function drawCal(){
-  const y=vm.getFullYear(),m=vm.getMonth(),first=new Date(y,m,1),n=new Date(y,m+1,0).getDate(),lm=latest();
-  $('calTitle').textContent=first.toLocaleDateString('en-CA',{month:'long',year:'numeric'});
-  $('calPrev').disabled=y<today.getFullYear()||(y===today.getFullYear()&&m<=today.getMonth());
-  $('calNext').disabled=y>lm.getFullYear()||(y===lm.getFullYear()&&m>=lm.getMonth());
-  const sel=st[st.which],wa=st.d1&&add(st.d1,-3),wb=st.d1&&retOf(st.d1,st.xd);
-  let h='';for(let i=0;i<first.getDay();i++)h+='<span class="dy blank"></span>';
-  for(let i=1;i<=n;i++){const d=new Date(y,m,i),s=dayState(d),is1=st.d1&&+d===+st.d1,is3=st.d3&&+d===+st.d3;
-    let c='dy'+(s==='open'?'':' '+s)+(wa&&d>=wa&&d<=wb&&!is1?' win':'')+(is1?' d1':'')+(is3?' d3':'');
-    const lbl=d.toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric'})+({full:', booked',off:', not available',few:', last kit left'}[s]||'')+(is1?', your wedding':'')+(is3?', second event':'');
-    h+=`<button type="button" class="${c}" data-d="${iso(d)}" aria-label="${lbl}" aria-pressed="${!!(sel&&+d===+sel)}"${s==='off'||s==='full'?' aria-disabled="true"':''} tabindex="-1">${i}</button>`}
-  $('cal').innerHTML=h;
-  const bs=[...$('cal').querySelectorAll('button')],t=bs.find(b=>b.getAttribute('aria-pressed')==='true')||bs.find(b=>!b.hasAttribute('aria-disabled'))||bs[0];
-  if(t)t.tabIndex=0;
-  $('calKey').querySelectorAll('.k-few,.k-full').forEach(i=>i.parentElement.hidden=!AV.live);
-  $('calNote').textContent=!C.endpoint?'Every open date can be requested. We check availability and confirm by email.':AV.live?'Dates update live. Green shows the days the kit is with you.':AV.err?'We couldn’t load live availability just now. Request any date and we’ll confirm by email.':'Checking availability…';
-}
-function jump(d){vm=new Date(d.getFullYear(),d.getMonth(),1)}
-$('calPrev').addEventListener('click',()=>{vm=new Date(vm.getFullYear(),vm.getMonth()-1,1);drawCal()});
-$('calNext').addEventListener('click',()=>{vm=new Date(vm.getFullYear(),vm.getMonth()+1,1);drawCal()});
-$('cal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.hasAttribute('aria-disabled'))return;
-  const k=b.dataset.d,d=parse(k);st[st.which]=d;st.status='';
-  track('date_selected',{which:st.which==='d1'?'wedding':'second_event',days_out:days(today,d),package:st.two?'double':'single'});
-  if(st.which==='d1'&&st.pre&&!st.d3)st.which='d3';
-  render();const nb=$('cal').querySelector(`[data-d="${k}"]`);if(nb){$('cal').querySelectorAll('button').forEach(x=>x.tabIndex=-1);nb.tabIndex=0;nb.focus()}});
-$('cal').addEventListener('keydown',e=>{const mv={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key];if(!mv)return;
-  const b=e.target.closest('button');if(!b)return;e.preventDefault();const d=add(parse(b.dataset.d),mv);
-  if(d<new Date(today.getFullYear(),today.getMonth(),1)||d>latest())return;
-  if(d.getMonth()!==vm.getMonth()||d.getFullYear()!==vm.getFullYear()){jump(d);drawCal()}
-  const t=$('cal').querySelector(`[data-d="${iso(d)}"]`);if(t){$('cal').querySelectorAll('button').forEach(x=>x.tabIndex=-1);t.tabIndex=0;t.focus()}});
-$('pw1').addEventListener('click',()=>{st.which='d1';if(st.d1)jump(st.d1);render()});
-$('pw3').addEventListener('click',()=>{st.which='d3';if(st.d3)jump(st.d3);else if(st.d1)jump(st.d1);render()});
-
-let shown=1039;
-function anim(to){const out=v=>$('tot').textContent='C$'+v.toLocaleString('en-CA');
-  if(reduce){out(to);shown=to;return}
-  const from=shown,t0=performance.now();shown=to;
-  const step=t=>{const k=Math.min(1,(t-t0)/450);out(Math.round(from+(to-from)*(1-(1-k)**3)));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
-function check(){
-  const d1=st.d1,d3=st.d3,pc=$('pc').value.trim().toUpperCase().replace(/\s/g,''),need=st.two?2:1;
-  if(!d1)return{info:'Pick your wedding date on the calendar to see when your kit arrives.'};
-  const pick=add(d1,-3),ret=retOf(d1,st.xd),o={pick,ret,len:days(pick,ret)+1,d1};
-  if(!freeFor(d1,need,st.xd))return{...o,err:st.two?'Two cameras aren’t free for that date. Try the Single Take or another date.':'That date is booked. Please pick another.'};
-  if(st.pre&&!d3)return{...o,err:'Now pick your second event date on the calendar.'};
-  if(st.pre&&d3>=pick&&d3<=ret)return{...o,err:'Your second event falls inside your wedding rental, so it’s already covered. Turn off the second event to save C$370.'};
-  if(st.pre&&!freeFor(d3,need,0))return{...o,err:'Your second event date is booked. Please pick another.'};
-  if(pc&&!/^[ABCEGHJ-NPRSTVXY]\d[A-Z]\d[A-Z]\d$/.test(pc))return{...o,err:'That doesn’t look like a Canadian postal code.'};
-  return{...o,ok:true,remote:/^[XY]/.test(pc)};
-}
-function render(){
-  $('c1').setAttribute('aria-pressed',!st.two);$('c2').setAttribute('aria-pressed',st.two);$('pre').setAttribute('aria-pressed',st.pre);
-  $('pickWhich').hidden=!st.pre;$('pw1').setAttribute('aria-pressed',st.which==='d1');$('pw3').setAttribute('aria-pressed',st.which==='d3');
-  $('pw1d').textContent=st.d1?sh(st.d1):'';$('pw3d').textContent=st.d3?sh(st.d3):'';
-  $('calLab').textContent=st.pre?(st.which==='d1'?'Pick your wedding date':'Pick your second event date'):'Pick your wedding date';
-  ADS.forEach(a=>$('ad-'+a.id).setAttribute('aria-pressed',st.ad.has(a.id)));
-  $('xd').textContent=st.xd?`${st.xd} extra day${st.xd>1?'s':''}`:'No extra days';$('xm').disabled=!st.xd;$('xp').disabled=st.xd>=4;
-  drawCal();anim(total());
-  const r=check();
-  let rows=`<dt>${st.two?'The Double Take':'The Single Take'}</dt><dd>C$${st.two?'1,409':'1,039'}</dd>`;
-  if(st.pre)rows+=`<dt>Second event${st.d3?', '+sh(st.d3):''}</dt><dd>C$370</dd>`;
-  ADS.filter(a=>st.ad.has(a.id)).forEach(a=>{rows+=`<dt>${a.n}</dt><dd>C$${a.p}</dd>`});
-  if(st.xd)rows+=`<dt>${st.xd} extra day${st.xd>1?'s':''}</dt><dd>C$${st.xd*35}</dd>`;
-  rows+=`<dt>Shipping, both ways</dt><dd>Free</dd><dt>Your films</dt><dd>${st.two?'5–7':'3–5'} min${st.pre?' + 2–4 min':''}</dd>`;
-  if(r.pick)rows+=`<dt>Days with the kit</dt><dd>${r.len}</dd><dt>Days until your wedding</dt><dd>${days(today,r.d1)}</dd>`;
-  $('dl').innerHTML=rows;
-  const tl=$('tl');
-  if(r.pick){tl.hidden=false;const w=days(r.pick,r.d1)/days(r.pick,r.ret)*100;
-    tl.innerHTML=`<div class="ln"></div><span class="pt a" style="left:0"><i></i>Arrives ${sh(r.pick)}</span><span class="pt w" style="left:${w}%"><i></i>I do! ${sh(r.d1)}</span><span class="pt z" style="left:100%"><i></i>Ship back ${sh(r.ret)}</span>`}else tl.hidden=true;
-  const m=$('msg'),b=$('req');
-  b.disabled=st.status==='sending';b.textContent=st.status==='sending'?'Sending…':'Request this date';
-  if(st.status==='sent'){m.className='msg';m.textContent=`Request received. We’ve emailed a copy to ${st.sentTo} and will confirm ${fmt(st.d1)} within one business day.`;return}
-  if(st.status==='fail'){m.className='msg warn';m.textContent='Sorry, that didn’t send. Email contact@handheldvows.com with your date and we’ll take it from there.';return}
-  if(st.status==='offline'){m.className='msg warn';m.textContent='This preview isn’t connected to our inbox, so nothing was sent. On handheldvows.com this button sends your request to us.';return}
-  m.className=r.ok?'msg':'msg warn';
-  m.textContent=r.err||r.info||(r.remote?'Some northern addresses can’t receive battery shipments. We’ll check yours and suggest options.':days(today,r.pick)<15?'Coming up fast! Request it now and we’ll reply as soon as we can.':'Looks good. Request it and we’ll confirm by email within one business day.');
-}
-const reset=()=>{if(st.status!=='sending')st.status=''};
-$('c1').addEventListener('click',()=>{st.two=false;reset();track('package_selected',{package:'single'});render()});
-$('c2').addEventListener('click',()=>{st.two=true;reset();track('package_selected',{package:'double'});render()});
-$('pre').addEventListener('click',()=>{st.pre=!st.pre;if(!st.pre){st.d3=null;st.which='d1'}else if(st.d1&&!st.d3)st.which='d3';reset();render()});
-$('ads').addEventListener('click',e=>{const b=e.target.closest('.ad');if(!b)return;const id=b.dataset.id;st.ad.has(id)?st.ad.delete(id):st.ad.add(id);reset();render()});
-$('xm').addEventListener('click',()=>{st.xd=Math.max(0,st.xd-1);reset();render()});
-$('xp').addEventListener('click',()=>{st.xd=Math.min(4,st.xd+1);reset();render()});
-$('f').addEventListener('input',()=>{reset();render()});
-$('f').addEventListener('submit',e=>e.preventDefault());
-
-/* sending: posts JSON to the Apps Script web app; success is shown only when it answers ok */
-async function post(payload){if(!C.endpoint)return'offline';
-  try{const r=await fetch(C.endpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});const j=await r.json();return j&&j.ok?'sent':'fail'}catch(e){return'fail'}}
-$('req').addEventListener('click',async()=>{const r=check(),em=$('em').value.trim(),nm=$('nm').value.trim();
-  if(!r.ok){render();const t=st.d1?$('pc'):$('cal').querySelector('[tabindex="0"]');if(t)t.focus();return}
-  if(!/^\S+@\S+\.\S+$/.test(em)){$('msg').className='msg warn';$('msg').textContent='Add your email so we can confirm your date.';$('em').focus();return}
-  if($('co').value){st.status='sent';st.sentTo=em;render();return}
-  st.status='sending';render();
-  const res=await post({type:'booking',package:st.two?'The Double Take':'The Single Take',cameras:st.two?2:1,secondEvent:st.pre,
-    addons:ADS.filter(a=>st.ad.has(a.id)).map(a=>a.n),extraDays:st.xd,weddingDate:iso(st.d1),secondDate:st.d3?iso(st.d3):'',
-    kitArrives:iso(r.pick),shipBack:iso(r.ret),postal:$('pc').value.trim().toUpperCase(),name:nm,email:em,marketing:$('mk').checked,total:total(),page:location.href.slice(0,200)});
-  st.status=res;st.sentTo=em;render();
-  track(res==='sent'?'request_submitted':'request_failed',{package:st.two?'double':'single',total:total(),second_event:st.pre,addons:st.ad.size,extra_days:st.xd})});
-
-/* reminder sign-up (CASL: express consent box must be ticked) */
-$('remf').addEventListener('submit',async e=>{e.preventDefault();const em=$('rem').value.trim(),out=$('rmsg');
-  if(!/^\S+@\S+\.\S+$/.test(em)){out.textContent='Add your email first.';$('rem').focus();return}
-  if(!$('remc').checked){out.textContent='Tick the box so we’re allowed to email you.';$('remc').focus();return}
-  $('remb').disabled=true;out.textContent='Sending…';
-  const res=await post({type:'reminder',email:em,consent:true,page:location.href.slice(0,200)});
-  $('remb').disabled=false;
-  out.textContent=res==='sent'?'Done. We’ll send one reminder, and you can unsubscribe any time.':res==='offline'?'This preview isn’t connected, so nothing was sent.':'Sorry, that didn’t go through. Email contact@handheldvows.com instead.';
-  if(res==='sent'){track('reminder_signup');$('remf').reset()}});
-
-async function loadAvail(){if(!C.endpoint)return;
-  try{const r=await fetch(C.endpoint+'?action=availability');const j=await r.json();
-    if(j&&j.ok){AV.live=true;AV.inv=+j.inventory||0;AV.used=j.used||{}}else AV.err=true}catch(e){AV.err=true}
-  render()}
-render();loadAvail();
-}
-</script>
+<script src="/app.js"></script>
 </body>
 </html>

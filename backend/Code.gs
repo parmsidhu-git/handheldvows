@@ -19,6 +19,7 @@ const SETTINGS = {
   inventory: 3,                      // how many camcorders you own. Change as you buy more.
   shipLead: 6,                       // keep in step with index.html: kit leaves this many days before the wedding
   returnTransit: 5,                  // keep in step with index.html: days from ship-back until the kit is ready again
+  maxPerHour: 30,                    // most form submissions accepted per hour, site-wide
   blockingStatuses: ['held', 'confirmed', 'paid', 'shipped', 'out'] // statuses that take a camera off the calendar
 };
 
@@ -46,8 +47,14 @@ function doGet(e) {
 }
 
 function doPost(e) {
+  if (!e || !e.postData || e.postData.contents.length > 8000) return json_({ ok: false, error: 'too large' });
   let data;
   try { data = JSON.parse(e.postData.contents); } catch (err) { return json_({ ok: false, error: 'bad json' }); }
+  if (!data || typeof data !== 'object') return json_({ ok: false, error: 'bad json' });
+  // Honeypot: real people never fill the hidden "company" field. Pretend it worked and do nothing.
+  if (data.company) return json_({ ok: true });
+  // Site-wide cap so the form can't be used to spam inboxes with auto-replies.
+  if (tooMany_('*all*', SETTINGS.maxPerHour)) return json_({ ok: false, error: 'busy' });
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
@@ -68,6 +75,8 @@ function booking_(d) {
   if (tooMany_(email)) return { ok: false, error: 'rate' };
   const wedding = date_(d.weddingDate);
   if (!wedding) return { ok: false, error: 'date' };
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  if (wedding < addDays_(today, 2) || wedding > addDays_(today, 730)) return { ok: false, error: 'date' };
   const row = {
     'Received': new Date(), 'Status': 'requested', 'Name': clean_(d.name, 80), 'Email': email,
     'Package': clean_(d.package, 40), 'Cameras': Number(d.cameras) === 2 ? 2 : 1, 'Wedding date': wedding,
@@ -158,7 +167,13 @@ function sheet_(ss, name, headers) {
 }
 function json_(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 /** Trim, cap length, and stop spreadsheet formula injection. */
-function clean_(v, max) { let s = String(v == null ? '' : v).trim().slice(0, max); if (/^[=+\-@]/.test(s)) s = "'" + s; return s; }
+function clean_(v, max) {
+  // Strip control characters (incl. newlines, so nothing can break an email header), cap length,
+  // and neutralise spreadsheet formula injection.
+  let s = String(v == null ? '' : v).replace(/[\u0000-\u001f\u007f\u2028\u2029]+/g, ' ').trim().slice(0, max);
+  if (/^[=+\-@|%]/.test(s)) s = "'" + s;
+  return s;
+}
 function date_(v) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v || '')); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
 function asDate_(v) { if (v instanceof Date && !isNaN(v)) { const d = new Date(v); d.setHours(0, 0, 0, 0); return d; } return date_(v); }
 function addDays_(d, n) { const r = new Date(d); r.setDate(r.getDate() + n); return r; }
@@ -166,7 +181,7 @@ function returnDate_(d, extra) { let r = addDays_(d, 1 + extra); while (r.getDay
 function key_(d) { return Utilities.formatDate(d, Session.getScriptTimeZone(), 'yyyy-MM-dd'); }
 function mark_(used, a, b, cams, today) { for (let x = new Date(a); x <= b; x = addDays_(x, 1)) { if (x < today) continue; const k = key_(x); used[k] = (used[k] || 0) + cams; } }
 /** At most 5 submissions per email address per hour. */
-function tooMany_(email) {
+function tooMany_(email, limit) {
   const c = CacheService.getScriptCache(), k = 'n:' + email.toLowerCase(), n = Number(c.get(k) || 0);
-  if (n >= 5) return true; c.put(k, String(n + 1), 3600); return false;
+  if (n >= (limit || 5)) return true; c.put(k, String(n + 1), 3600); return false;
 }

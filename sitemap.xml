@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://handheldvows.com/</loc></url>
-  <url><loc>https://handheldvows.com/privacy.html</loc></url>
+  <url><loc>https://handheldvows.com/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
+  <url><loc>https://handheldvows.com/guides/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://handheldvows.com/guides/how-to-film-your-own-wedding/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+  <url><loc>https://handheldvows.com/guides/wedding-shot-list-for-guests/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+  <url><loc>https://handheldvows.com/guides/wedding-videographer-alternatives/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+  <url><loc>https://handheldvows.com/guides/video-guest-book-ideas/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+  <url><loc>https://handheldvows.com/privacy.html</loc><lastmod>2026-12-13</lastmod><priority>0.2</priority></url>
 </urlset>

@@ -1,6 +1,6 @@
 # Only the public site files are published. docs/ and backend/ stay in the repo.
 [build]
-  command = "rm -rf public && mkdir public && cp index.html privacy.html 404.html robots.txt sitemap.xml favicon.svg favicon-32.png apple-touch-icon.png icon-512.png og-image.png public/"
+  command = "rm -rf public && mkdir public && cp index.html app.js privacy.html 404.html security.txt robots.txt sitemap.xml favicon.svg favicon-32.png apple-touch-icon.png icon-512.png og-image.png analytics.js public/ && cp -r guides public/"
   publish = "public"
 
 [[redirects]]
@@ -14,9 +14,23 @@
   to = "/favicon-32.png"
   status = 200
 
+[[redirects]]
+  from = "/.well-known/security.txt"
+  to = "/security.txt"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://us-assets.i.posthog.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://us.i.posthog.com https://us-assets.i.posthog.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+    X-Frame-Options = "DENY"
+    Cross-Origin-Opener-Policy = "same-origin"
+
+[[headers]]
+  for = "/.well-known/security.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
