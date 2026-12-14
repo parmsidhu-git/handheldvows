@@ -1,6 +1,6 @@
 # Email templates
 
-Send these from **hello@handheldvows.com**: Gmail's "From" menu, once send-as is set up (see SETUP.md step 4). Save each one as a Gmail template: Settings → Advanced → Templates → Enable, then in a draft choose ⋮ → Templates → Save draft as template.
+Send these from **contact@handheldvows.com**: Gmail's "From" menu, once send-as is set up (see SETUP.md step 4). Save each one as a Gmail template: Settings → Advanced → Templates → Enable, then in a draft choose ⋮ → Templates → Save draft as template.
 
 Replace anything in [square brackets] before sending.
 

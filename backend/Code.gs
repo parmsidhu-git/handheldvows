@@ -13,8 +13,8 @@
  */
 
 const SETTINGS = {
-  inbox: 'hello@handheldvows.com',   // where new requests are emailed
-  fromAlias: 'hello@handheldvows.com', // replies to couples come from this address if it is a Gmail "send as" alias
+  inbox: 'contact@handheldvows.com',   // where new requests are emailed
+  fromAlias: 'contact@handheldvows.com', // replies to couples come from this address if it is a Gmail "send as" alias
   fromName: 'Handheld Vows',
   inventory: 3,                      // how many camcorders you own. Change as you buy more.
   shipLead: 6,                       // keep in step with index.html: kit leaves this many days before the wedding

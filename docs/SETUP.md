@@ -32,7 +32,7 @@ Open Route 53 → Hosted zones → handheldvows.com → **Create record** for ea
 | (blank) | MX | `1 smtp.google.com` | Delivers @handheldvows.com mail to Workspace |
 | (blank) | TXT | `v=spf1 include:_spf.google.com ~all` | Lets Gmail send as @handheldvows.com |
 | `google._domainkey` | TXT | the DKIM key from Admin → Apps → Gmail → Authenticate email (select handheldvows.com) | Signs outgoing mail so it doesn't land in spam |
-| `_dmarc` | TXT | `v=DMARC1; p=none; rua=mailto:hello@handheldvows.com` | Reports on spoofing; tighten to `p=quarantine` after a month |
+| `_dmarc` | TXT | `v=DMARC1; p=none; rua=mailto:contact@handheldvows.com` | Reports on spoofing; tighten to `p=quarantine` after a month |
 | (blank) | A | `75.2.60.5` | Points the site at Netlify (step 6) |
 | `www` | CNAME | `<your-site>.netlify.app` | www goes to Netlify, which redirects to the bare domain |
 
@@ -42,14 +42,14 @@ Some notes on these records:
 - **DKIM:** after adding the DKIM record, go back to Admin → Gmail → Authenticate email and click **Start authentication**.
 - **Netlify:** if Netlify shows a different load-balancer IP when you add the domain, use the one Netlify shows.
 
-## 3. Create hello@handheldvows.com as an alias (free)
+## 3. Create contact@handheldvows.com as an alias (free)
 
 1. In the Admin console go to **Directory → Users**.
 2. Click the Amari user who should receive Handheld Vows mail.
 3. Open **User information → Alternate email addresses (email aliases)**.
-4. Add `hello` @ `handheldvows.com`.
+4. Add `contact` @ `handheldvows.com`.
 
-Mail to hello@handheldvows.com now arrives in that person's inbox, with no new licence.
+Mail to contact@handheldvows.com now arrives in that person's inbox, with no new licence.
 
 ## 4. Give it its own inbox inside Gmail
 
@@ -57,12 +57,12 @@ Signed in as that Amari user:
 
 1. **Make a label for Handheld Vows mail.**
    1. Go to Gmail → Settings → **Filters and blocked addresses → Create a new filter**.
-   2. In **To**, enter `hello@handheldvows.com`, then click **Create filter**.
+   2. In **To**, enter `contact@handheldvows.com`, then click **Create filter**.
    3. Tick **Skip the Inbox**, **Apply the label** (new label: `Handheld Vows`), and **Never send it to Spam**.
    4. Create the filter.
 2. **Reply as Handheld Vows.**
    1. Go to Settings → **Accounts → Send mail as → Add another email address**.
-   2. Name: `Handheld Vows`. Address: `hello@handheldvows.com`.
+   2. Name: `Handheld Vows`. Address: `contact@handheldvows.com`.
    3. Leave "Treat as an alias" ticked.
    4. Also set **When replying to a message: Reply from the same address the message was sent to**.
 3. **Optional, recommended: a separate inbox view.** Settings → Inbox → Inbox type: **Multiple inboxes**, with section 1 set to `label:handheld-vows`. Handheld Vows mail then sits in its own panel.
@@ -79,7 +79,7 @@ Do this signed in as the same Amari user, so the auto-reply can send from the al
    5. Click **Save**.
    6. Choose the `setup` function in the toolbar and click **Run**.
    7. Approve the permissions. It asks for Sheets, Gmail send and Mail access, all for your own account.
-   8. Check the run log. It lists your send-as aliases, and `hello@handheldvows.com` must be among them; if it isn't, finish step 4 first.
+   8. Check the run log. It lists your send-as aliases, and `contact@handheldvows.com` must be among them; if it isn't, finish step 4 first.
 2. **Deploy it.**
    1. Click **Deploy → New deployment**, choose the type **Web app**, and set:
       - Execute as: **Me**
@@ -88,7 +88,7 @@ Do this signed in as the same Amari user, so the auto-reply can send from the al
 3. **Connect the site.** In `index.html`, find `const C={` near the top of the script and paste the URL into `endpoint:''`. Commit and push.
 4. **Test it.** Book a date on the live site using your own email. You should get:
    - A new row in the **Bookings** sheet
-   - An email at hello@handheldvows.com (under the label)
+   - An email at contact@handheldvows.com (under the label)
    - A confirmation email sent as Handheld Vows
 
 ### Running bookings day to day

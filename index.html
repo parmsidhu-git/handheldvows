@@ -504,7 +504,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
   <div>
     <h2>Not the couple? This is <em>the</em> gift.</h2>
     <p style="margin-top:18px">Parents, maids of honour and best men: give them the film nobody else will think of. We can send a gift card for any package, and the couple picks their date.</p>
-    <p class="hand" style="font-size:26px">ask us: <a href="mailto:hello@handheldvows.com">hello@handheldvows.com</a></p>
+    <p class="hand" style="font-size:26px">ask us: <a href="mailto:contact@handheldvows.com">contact@handheldvows.com</a></p>
   </div>
   <svg viewBox="0 0 300 220" aria-hidden="true">
     <rect x="20" y="30" width="260" height="160" rx="20" fill="#fff" stroke="#141210" stroke-width="4"/>
@@ -572,7 +572,7 @@ footer b{font-weight:600;display:block;margin-bottom:6px}
 
 <footer><div class="in">
   <div><a class="logo" href="#top">Handheld Vows</a><p style="color:var(--soft);margin-top:10px;max-width:34ch">Camcorder rental and wedding film editing for couples across Canada.</p></div>
-  <div><b>Contact</b><a href="mailto:hello@handheldvows.com">hello@handheldvows.com</a><br>We reply within one business day</div>
+  <div><b>Contact</b><a href="mailto:contact@handheldvows.com">contact@handheldvows.com</a><br>We reply within one business day</div>
   <div><b>Explore</b><a href="#how">How it works</a><br><a href="#book">Packages</a><br><a href="#faq">Questions</a></div>
   <div><b>Policies</b><a href="#terms">Rental agreement</a><br><a href="#policies">Cancellations</a><br><a href="privacy.html">Privacy policy</a></div>
   <p class="fine">Prices in CAD before applicable taxes. Bookings are confirmed by email and paid through a secure checkout link.</p>
@@ -588,7 +588,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- settings: fill these in when you go live (see docs/SETUP.md) ---------- */
 const C={
-  endpoint:'',                 // Google Apps Script web app URL, ends in /exec
+  endpoint:'https://script.google.com/macros/s/AKfycbxcQTbpUfQpQRyfjsHAGE3BRHRmkMI7fSyRtYyK6kRfzmDW8-qvYO081W5VEu1A6I42sg/exec', // Google Apps Script web app (contact@amarifilms.com)
   posthogKey:'',               // PostHog project API key (starts phc_), optional
   posthogHost:'https://us.i.posthog.com',
   minLeadDays:7,               // earliest bookable date, days from today
@@ -766,7 +766,7 @@ function render(){
   const m=$('msg'),b=$('req');
   b.disabled=st.status==='sending';b.textContent=st.status==='sending'?'Sending…':'Request this date';
   if(st.status==='sent'){m.className='msg';m.textContent=`Request received. We’ve emailed a copy to ${st.sentTo} and will confirm ${fmt(st.d1)} within one business day.`;return}
-  if(st.status==='fail'){m.className='msg warn';m.textContent='Sorry, that didn’t send. Email hello@handheldvows.com with your date and we’ll take it from there.';return}
+  if(st.status==='fail'){m.className='msg warn';m.textContent='Sorry, that didn’t send. Email contact@handheldvows.com with your date and we’ll take it from there.';return}
   if(st.status==='offline'){m.className='msg warn';m.textContent='This preview isn’t connected to our inbox, so nothing was sent. On handheldvows.com this button sends your request to us.';return}
   m.className=r.ok?'msg':'msg warn';
   m.textContent=r.err||r.info||(r.remote?'Some northern addresses can’t receive battery shipments. We’ll check yours and suggest options.':days(today,r.pick)<15?'Coming up fast! Request it now and we’ll reply as soon as we can.':'Looks good. Request it and we’ll confirm by email within one business day.');
@@ -802,7 +802,7 @@ $('remf').addEventListener('submit',async e=>{e.preventDefault();const em=$('rem
   $('remb').disabled=true;out.textContent='Sending…';
   const res=await post({type:'reminder',email:em,consent:true,page:location.href.slice(0,200)});
   $('remb').disabled=false;
-  out.textContent=res==='sent'?'Done. We’ll send one reminder, and you can unsubscribe any time.':res==='offline'?'This preview isn’t connected, so nothing was sent.':'Sorry, that didn’t go through. Email hello@handheldvows.com instead.';
+  out.textContent=res==='sent'?'Done. We’ll send one reminder, and you can unsubscribe any time.':res==='offline'?'This preview isn’t connected, so nothing was sent.':'Sorry, that didn’t go through. Email contact@handheldvows.com instead.';
   if(res==='sent'){track('reminder_signup');$('remf').reset()}});
 
 async function loadAvail(){if(!C.endpoint)return;
