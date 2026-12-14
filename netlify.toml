@@ -1,5 +1,7 @@
+# Only the public site files are published. docs/ and backend/ stay in the repo.
 [build]
-  publish = "."
+  command = "rm -rf public && mkdir public && cp index.html privacy.html robots.txt sitemap.xml public/"
+  publish = "public"
 
 [[redirects]]
   from = "https://www.handheldvows.com/*"
