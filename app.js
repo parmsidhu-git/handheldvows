@@ -49,7 +49,7 @@ const tkh=tk.map(t=>`<span>${t}</span>`).join('');$('tick').innerHTML=tkh+tkh;
 /* ---------- kit ---------- */
 
 /* ---------- bingo ---------- */
-const sq=['First kiss','Ring bearer goes rogue','Grandma on the dance floor','Dad tears up','Best man’s speech','Cutting the cake','Bouquet toss','Sparkler exit','A message to the couple','Getting-ready chaos','The first look','Conga line','Shoes come off','Late-night snack','Happy crying','Your grand entrance'];
+const sq=['First kiss','Ring bearer goes rogue','Grandma on the dance floor','Dad tears up','Best man’s speech','Cutting the cake','Bouquet toss','Sparkler exit','A message to the couple','Getting-ready giggles','The first look','Conga line','Shoes come off','Late-night snack','Happy crying','Your grand entrance'];
 const on=new Set([0,5]);
 const lines=[];for(let r=0;r<4;r++){lines.push([0,1,2,3].map(c=>r*4+c));lines.push([0,1,2,3].map(c=>c*4+r))}lines.push([0,5,10,15],[3,6,9,12]);
 let won=0;

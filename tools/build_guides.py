@@ -76,7 +76,7 @@ FOOT = """
 </html>
 """
 
-CTA = """<section class="cta"><h2>Let your people film it</h2><p>We ship a 4K camcorder kit anywhere in Canada. Your guests pass it around, and our editors make your wedding film. From C$1,039, free shipping both ways.</p><a class="btn" href="/#book">Check your date</a></section>"""
+CTA = """<section class="cta"><h2>Let your people film it</h2><p>We ship a 4K camcorder kit anywhere in Canada. Your guests pass it around, and our professional team makes your wedding film. From C$1,039, free shipping both ways.</p><a class="btn" href="/#book">Check your date</a></section>"""
 
 
 def page(title, meta, url, ogtype, ogtitle, ld, body):

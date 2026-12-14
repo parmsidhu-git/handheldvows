@@ -39,10 +39,10 @@ GUIDES = [
 <p>Some moments only happen once. Put a fully charged battery in before the ceremony, set up the tripod for the vows and speeches, and make sure your camera captain knows the timeline. Everything else can be spontaneous.</p>
 
 <h2>Get it edited</h2>
-<p>Raw footage is wonderful but hours long. An edit turns it into something you’ll actually share: a short film built around the best moments, with the speeches and dances kept intact. You can edit it yourself, ask a talented friend, or have editors do it for you.</p>
+<p>Raw footage is wonderful but hours long. An edit turns it into something you’ll actually share: a short film built around the best moments, with the speeches and dances kept intact. You can edit it yourself, ask a talented friend, or have a professional team do it for you.</p>
 
 <h2>The easy way</h2>
-<p>Handheld Vows ships a tested 4K camcorder kit anywhere in Canada a few days before your wedding, with batteries, a memory card and a quick-start card for your camera captain. You pass it around, send it back with the prepaid label, and our editors turn it into your wedding film, plus every original clip.</p>
+<p>Handheld Vows ships a tested 4K camcorder kit anywhere in Canada a few days before your wedding, with batteries, a memory card and a quick-start card for your camera captain. You pass it around, send it back with the prepaid label, and our professional team turns it into your wedding film, plus every original clip.</p>
 """,
 },
 {
@@ -54,7 +54,7 @@ GUIDES = [
 <h2>Getting ready</h2>
 <ul>
 <li>The dress, suit or outfit hanging up before anyone puts it on</li>
-<li>Hair and makeup chaos, with everyone talking at once</li>
+<li>Hair and makeup laughs, with everyone talking at once</li>
 <li>Someone helping with a button, a tie or a zip</li>
 <li>Parents seeing the couple ready for the first time</li>
 <li>A quick message from each person in the room</li>
@@ -179,7 +179,7 @@ GUIDES = [
 <p>Messages are only good if you can hear them. Keep the station away from the speakers and the bar, and have guests stand close to the camera. A small microphone makes a big difference in a loud room.</p>
 
 <h2>Turn it into something you’ll watch</h2>
-<p>An hour of messages is wonderful but hard to sit through. Have the best ones edited into your wedding film, and keep the full set as originals. With <a href="/">Handheld Vows</a>, your guests film messages on the same camcorder that captures the rest of the day, and our editors weave the best into your film.</p>
+<p>An hour of messages is wonderful but hard to sit through. Have the best ones edited into your wedding film, and keep the full set as originals. With <a href="/">Handheld Vows</a>, your guests film messages on the same camcorder that captures the rest of the day, and our professional team weaves the best into your film.</p>
 <p>Want more filming ideas? Grab our <a href="/guides/wedding-shot-list-for-guests/">wedding shot list for guests</a>.</p>
 """,
 },
