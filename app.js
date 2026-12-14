@@ -5,16 +5,12 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- settings: fill these in when you go live (see docs/SETUP.md) ---------- */
 const C={
   endpoint:'https://script.google.com/macros/s/AKfycbxcQTbpUfQpQRyfjsHAGE3BRHRmkMI7fSyRtYyK6kRfzmDW8-qvYO081W5VEu1A6I42sg/exec', // Google Apps Script web app (contact@amarifilms.com)
-  posthogKey:'phc_qzoYnoqCeJeKAx6iYG6SdpRG5Zc5yiU4ayErwFFM3UKR', // PostHog project key (public by design)
-  posthogHost:'https://us.i.posthog.com',
   minLeadDays:7,               // earliest bookable date, days from today
   maxDays:540,                 // how far ahead people can book
   shipLead:6,                  // kit leaves us this many days before the wedding
   returnTransit:5              // days from ship-back until the kit is ready again
 };
-function track(ev,props){try{if(window.posthog&&window.posthog.capture)window.posthog.capture(ev,props)}catch(e){}}
-if(C.posthogKey){const ps=document.createElement('script');ps.async=true;ps.src=C.posthogHost.replace('.i.posthog','-assets.i.posthog')+'/static/array.js';
-  ps.onload=()=>{try{window.posthog.init(C.posthogKey,{api_host:C.posthogHost,persistence:'memory',person_profiles:'identified_only',autocapture:false})}catch(e){}};document.head.appendChild(ps)}
+function track(ev,props){if(window.hvTrack)window.hvTrack(ev,props)}
 
 /* ---------- hero: pass the camera ---------- */
 const P=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><circle cx="0" cy="-30" r="11"/><path d="M-16 40q2-52 16-58q14 6 16 58z"/></g>`;
@@ -61,7 +57,7 @@ function drawBingo(){
   const win=lines.filter(l=>l.every(i=>on.has(i))),w=new Set(win.flat());
   $('grid').innerHTML=sq.map((t,i)=>`<button type="button" class="sq${w.has(i)?' win':''}" data-i="${i}" aria-pressed="${on.has(i)}">${t}</button>`).join('');
   $('bres').textContent=win.length?`Bingo! ${win.length>1?win.length+' lines. ':''}Your guests are going to have a field day.`:`${on.size} of 16 marked. Keep going.`;
-  if(win.length>won)confetti();won=win.length}
+  if(win.length>won){confetti();track('bingo_line',{lines:win.length})}won=win.length}
 $('grid').addEventListener('click',e=>{const b=e.target.closest('.sq');if(!b)return;const i=+b.dataset.i;on.has(i)?on.delete(i):on.add(i);drawBingo();$('grid').querySelector(`[data-i="${i}"]`).focus()});
 function confetti(){if(reduce)return;const c=$('conf'),cols=['#ffb627','#f7a1bd','#bfe2f3','#e2f26f','#ff8a5b'];
   c.innerHTML=[...Array(70)].map((_,i)=>`<i style="left:${Math.random()*100}%;background:${cols[i%cols.length]};--x:${(Math.random()*160-80).toFixed(0)}px;--r:${(Math.random()*720).toFixed(0)}deg;animation-delay:${(Math.random()*.4).toFixed(2)}s"></i>`).join('');
@@ -115,7 +111,7 @@ function drawCal(){
 }
 function jump(d){vm=new Date(d.getFullYear(),d.getMonth(),1)}
 $('calPrev').addEventListener('click',()=>{vm=new Date(vm.getFullYear(),vm.getMonth()-1,1);drawCal()});
-$('calNext').addEventListener('click',()=>{vm=new Date(vm.getFullYear(),vm.getMonth()+1,1);drawCal()});
+$('calNext').addEventListener('click',()=>{track('calendar_month_changed',{dir:'next'});vm=new Date(vm.getFullYear(),vm.getMonth()+1,1);drawCal()});
 $('cal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.hasAttribute('aria-disabled'))return;
   const k=b.dataset.d,d=parse(k);st[st.which]=d;st.status='';
   track('date_selected',{which:st.which==='d1'?'wedding':'second_event',days_out:days(today,d),package:st.two?'double':'single'});
@@ -175,10 +171,10 @@ function render(){
 const reset=()=>{if(st.status!=='sending')st.status=''};
 $('c1').addEventListener('click',()=>{st.two=false;reset();track('package_selected',{package:'single'});render()});
 $('c2').addEventListener('click',()=>{st.two=true;reset();track('package_selected',{package:'double'});render()});
-$('pre').addEventListener('click',()=>{st.pre=!st.pre;if(!st.pre){st.d3=null;st.which='d1'}else if(st.d1&&!st.d3)st.which='d3';reset();render()});
-$('ads').addEventListener('click',e=>{const b=e.target.closest('.ad');if(!b)return;const id=b.dataset.id;st.ad.has(id)?st.ad.delete(id):st.ad.add(id);reset();render()});
-$('xm').addEventListener('click',()=>{st.xd=Math.max(0,st.xd-1);reset();render()});
-$('xp').addEventListener('click',()=>{st.xd=Math.min(4,st.xd+1);reset();render()});
+$('pre').addEventListener('click',()=>{st.pre=!st.pre;track('second_event_toggled',{on:st.pre});if(!st.pre){st.d3=null;st.which='d1'}else if(st.d1&&!st.d3)st.which='d3';reset();render()});
+$('ads').addEventListener('click',e=>{const b=e.target.closest('.ad');if(!b)return;const id=b.dataset.id;st.ad.has(id)?st.ad.delete(id):st.ad.add(id);track('addon_toggled',{addon:id,on:st.ad.has(id)});reset();render()});
+$('xm').addEventListener('click',()=>{st.xd=Math.max(0,st.xd-1);track('extra_days_changed',{days:st.xd});reset();render()});
+$('xp').addEventListener('click',()=>{st.xd=Math.min(4,st.xd+1);track('extra_days_changed',{days:st.xd});reset();render()});
 $('f').addEventListener('input',()=>{reset();render()});
 $('f').addEventListener('submit',e=>e.preventDefault());
 
