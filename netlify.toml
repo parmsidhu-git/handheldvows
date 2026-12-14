@@ -1,6 +1,6 @@
 # Only the public site files are published. docs/ and backend/ stay in the repo.
 [build]
-  command = "rm -rf public && mkdir public && cp index.html privacy.html robots.txt sitemap.xml public/"
+  command = "rm -rf public && mkdir public && cp index.html privacy.html 404.html robots.txt sitemap.xml favicon.svg favicon-32.png apple-touch-icon.png icon-512.png og-image.png public/"
   publish = "public"
 
 [[redirects]]
@@ -8,6 +8,11 @@
   to = "https://handheldvows.com/:splat"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/favicon.ico"
+  to = "/favicon-32.png"
+  status = 200
 
 [[headers]]
   for = "/*"
