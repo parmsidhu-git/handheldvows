@@ -41,7 +41,7 @@ const mbObs=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add
 ['top','book'].forEach(id=>mbObs.observe($(id)));mbObs.observe(document.querySelector('.cta'));
 
 /* ---------- ticker ---------- */
-const tk=['Grandpa’s dance moves','The flower girl’s review of the cake','Speech, take two','The 1 a.m. pizza run','Your dad tearing up (he’ll deny it)','The sparkler exit','Getting-ready chaos','Every “say something to the couple!”'];
+const tk=['Grandpa’s dance moves','The flower girl’s review of the cake','Speech, take two','The 1 a.m. pizza run','Your dad tearing up (he’ll deny it)','The sparkler exit','Getting-ready giggles','Every “say something to the couple!”'];
 const tkh=tk.map(t=>`<span>${t}</span>`).join('');$('tick').innerHTML=tkh+tkh;
 
 /* ---------- steps ---------- */
