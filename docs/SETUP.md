@@ -109,15 +109,38 @@ Do this signed in as the same Amari user, so the auto-reply can send from the al
 
 Every push to `main` now deploys the site.
 
-## 7. Payments (Stripe Payment Links)
+## 7. Payments (Stripe Payment Links): done
 
-1. Create a Stripe account for Handheld Vows (Canadian business, CAD).
-2. Under **Products**, add The Single Take (C$1,039), The Double Take (C$1,409), the second event (C$370), each add-on, and an extra day (C$35, adjustable quantity).
-3. Turn on **Stripe Tax** or add tax rates for GST/HST by province.
-4. For each confirmed booking, create a **Payment Link** with the right items, or reuse one per package, and paste it into your confirmation reply (template in [`emails.md`](emails.md)).
-5. Mark the Bookings row `paid` when Stripe emails you.
+The **Handheld Vows** Stripe account (separate from Amari Films, same login) has these products, all CAD with prices before tax:
 
-Why links instead of a checkout on the site: you confirm the date and the shipping address first, so nobody pays for a date you can't fill.
+| Product | Price |
+|---|---|
+| The Single Take | C$1,039 |
+| The Double Take | C$1,409 |
+| Second event | C$370 |
+| Add-on: Digital camera | C$105 |
+| Add-on: Tall tripod | C$45 |
+| Add-on: Mini microphone | C$70 |
+| Extra rental day | C$35 (1 to 4) |
+
+Payment links:
+
+- **The Single Take:** https://buy.stripe.com/9B64gyabscZD1SiaBmfMA00
+- **The Double Take:** https://buy.stripe.com/5kQ00i3N49Nr7cCcJufMA01
+
+Each link asks for a Canadian shipping address, a phone number and the wedding date. The couple can tick the second event, add-ons and extra days on the checkout page, so one link per package covers every combination.
+
+**For each confirmed booking:**
+
+1. Send the link for their package in the "date confirmed" email.
+2. Stripe emails you when they pay. Set the Bookings row to `paid`.
+3. Check that the extras they paid for match their request.
+
+**Still to do in the Stripe dashboard:**
+
+- **Branding:** Settings → Branding. Add the logo, set the colour to marigold #ffb627, and set the public business name to Handheld Vows.
+- **Card statement name:** Settings → Public details. Set the statement descriptor to `HANDHELD VOWS`.
+- **Tax:** Settings → Tax. Add your GST/HST registration and turn on Stripe Tax. Then edit each payment link and turn on **Collect tax automatically**. Until then, the links charge prices without tax.
 
 ## 8. Analytics (PostHog, optional)
 

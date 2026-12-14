@@ -22,7 +22,9 @@ The automatic "we got your request" email is sent by the Apps Script backend. It
 > - **Ship it back by:** [ship-back date], with the prepaid label in the case
 > - **Total before tax:** C$[total]
 >
-> To lock it in, check out here: [Stripe Payment Link]
+> To lock it in, check out here: [Single Take: https://buy.stripe.com/9B64gyabscZD1SiaBmfMA00 | Double Take: https://buy.stripe.com/5kQ00i3N49Nr7cCcJufMA01]
+>
+> You can add the extras you asked for on the checkout page: [list their add-ons / extra days / second event].
 >
 > We'll hold the date for 72 hours. At checkout, please give the shipping address and a phone number the courier can reach on delivery day.
 >
