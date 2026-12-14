@@ -208,3 +208,6 @@ async function loadAvail(){if(!C.endpoint)return;
   render()}
 render();loadAvail();
 }
+
+// Run the ticker only while it is on screen
+{const t=document.querySelector('.tick');if(t)new IntersectionObserver(es=>es.forEach(e=>t.classList.toggle('on',e.isIntersecting))).observe(t)}
